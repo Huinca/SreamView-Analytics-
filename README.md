@@ -13,7 +13,7 @@ Este repositorio contiene la solución integral de Visualización de Datos para 
 - `docs/`: Documentación del proyecto, incluyendo informes técnicos y presentaciones.
 
 ## Entregables Principales
-1. **Informe Técnico Ejecutivo** (`docs/Informe_Tecnico_Chavez_Huincaman_Ramirez.docx`)
+1. **Informe Técnico Ejecutivo** (`docs/INFORME TÉCNICO EFT VISUALIZACION DE DATOS.pdf`)
 2. **Dashboard Interactivo Optimizado** (`dashboard/Streamview_Analytics.pbix`)
 3. **Presentación Ejecutiva** (`docs/Streamview_Analytics.pptx`)
 
